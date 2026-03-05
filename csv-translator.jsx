@@ -29,14 +29,14 @@ const MODELS = [
   {
     id: "deepseek",
     label: "DeepSeek V3.2",
-    model: "deepseek-ai/deepseek-v3.2",
-    apiKey: import.meta.env.VITE_NVIDIA_API_KEY_1,
+    model: import.meta.env.VITE_MODEL_1,
+    apiKey: import.meta.env.VITE_KEY_1,
   },
   {
     id: "llama",
     label: "Llama 3.3 70B",
-    model: "meta/llama-3.3-70b-instruct",
-    apiKey: import.meta.env.VITE_NVIDIA_API_KEY_2,
+    model: import.meta.env.VITE_MODEL_2,
+    apiKey: import.meta.env.VITE_KEY_2,
   },
 ];
 

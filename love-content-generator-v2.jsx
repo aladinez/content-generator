@@ -22,33 +22,6 @@ const CATEGORIES = [
   { id: "passionate",    label: "Passionate",     emoji: "🔥", target: 500  },
 ];
 
-const MODELS = [
-  {
-    id: "deepseek-ai/deepseek-v3-0324",
-    label: "DeepSeek V3",
-    tag: "BEST QUALITY",
-    desc: "Maximum creativity & uniqueness",
-    color: "#f0a500",
-    costPer1k: 0.02,
-  },
-  {
-    id: "deepseek-ai/deepseek-r1",
-    label: "DeepSeek R1",
-    tag: "RECOMMENDED",
-    desc: "Great quality, fast & efficient",
-    color: "#aa55ff",
-    costPer1k: 0.01,
-  },
-  {
-    id: "meta/llama-3.3-70b-instruct",
-    label: "Llama 3.3 70B",
-    tag: "BULK / CHEAP",
-    desc: "Fast, cheap, solid for free-tier",
-    color: "#33ccaa",
-    costPer1k: 0.003,
-  },
-];
-
 const LANGUAGES = [
   { code: "en", label: "English",    flag: "🇺🇸" },
   { code: "es", label: "Spanish",    flag: "🇪🇸" },
@@ -182,8 +155,8 @@ Generate ${quantity} items:`;
 
 // ─── MAIN COMPONENT ──────────────────────────────────────────────────────────
 
-const API_KEY = import.meta.env.VITE_NVIDIA_API_KEY_1;
-const MODEL   = "deepseek-ai/deepseek-v3.2";
+const API_KEY = import.meta.env.VITE_KEY_1;
+const MODEL   = import.meta.env.VITE_MODEL_1;
 
 export default function App() {
   // Config
